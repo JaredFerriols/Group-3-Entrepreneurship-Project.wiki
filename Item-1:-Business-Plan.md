@@ -72,5 +72,5 @@ Key Result: Have at least 100,000 followers on Instagram, 10,000 subscribers on 
 Objective: Have our company gain access to the Pacific Ocean.
 Key Result: Gain 10% of the area that the Pacific encompasses surrounding Hawaii.
 
-## Slogan
+## F. Slogan
 "Beyond the Sea."
