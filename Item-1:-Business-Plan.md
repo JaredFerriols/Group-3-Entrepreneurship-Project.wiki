@@ -47,6 +47,7 @@ After high school, Lewell went on to study computer science at Cal State East Ba
 
 
 ## Jared Ferriols
+![](https://imagetolink.com/ib/AZ89vsiEb4)
 Jared Ferriols is a capable computer science graduate. Jared has always dreamed of experiencing the future of technology, and aspires to contribute to building that future.
 
 
