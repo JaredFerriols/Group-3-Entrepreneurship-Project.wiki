@@ -67,6 +67,9 @@ During Jared's pursuit of his Bachelor's Degree in Computer Science at Cal State
 
 
 ## Abhiram Manda
+![](https://github.com/JaredFerriols/Seanet/blob/main/wiki_images/abhiram1.png)
+
+
 Abhiram Manda is a talented computer science graduate. Abhiram has always believed that you can change the world with technology.
 
 In high school, he found himself loving the technology world and was curious to see how apps worked. After high school, he went to a community college so he can transfer to a good college for Computer Science. He soon landed in Cal State East Bay. Before joining, he did a 6-month internship at one of the most prestigious colleges, Stanford. Where he learned all the knowledge he has in computer science. He also created a program where you can buy tickets to a cruise line. Where he sold the program to a cruise line now called the Carnival.
