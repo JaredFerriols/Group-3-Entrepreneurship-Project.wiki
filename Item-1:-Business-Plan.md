@@ -77,16 +77,16 @@ In high school, he found himself loving the technology world and was curious to 
 
 # E. Strategy
 ## 1ST OKR
-Objective : Have our company be recognized by school systems via internships and scholarships.
-Key Result: Have at most 40% of highschools and colleges within the U.S. recognize us as a company. 
+Objective: Have our company build the floor foundation near the Hawaiian coast.
+Key Result: Have at most 90% of the floor foundation built on the seafloor in 3 years.
 
 ## 2ND OKR
-Objective : Have our company become social media famous.
-Key Result: Have at least 100,000 followers on Instagram, 10,000 subscribers on Youtube, and increase organic search traffic to our website by 20%.
+Objective: Have the company create an improved high-strength concrete for underwater construction.
+Key Result: Have the high-strength concrete mix be able to increase compressive strength by 25% of 8000 psi in 3 years.
 
 ## 3RD OKR
-Objective: Have our company gain access to the Pacific Ocean.
-Key Result: Gain 10% of the area that the Pacific encompasses surrounding Hawaii.
+Objective: Have our company gain offshore construction contracts to build in the Pacific Ocean.
+Key Result: Gain 10% that the Pacific encompasses surrounding Hawaii through approved offshore construction contracts in 3 years.
 
 # F. Slogan
 "Beyond the Sea."
