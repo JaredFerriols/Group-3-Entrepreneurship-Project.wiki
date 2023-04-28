@@ -53,8 +53,7 @@ After high school, Lewell went on to study computer science at Cal State East Ba
 
 
 ## Jared Ferriols
-![](https://github.com/JaredFerriols/Seanet/blob/main/wiki_images/biography.jpg)
-
+![](https://github.com/JaredFerriols/Group-3-Entrepreneurship-Project/blob/main/wiki_images/biography-removebg-preview.png)
 
 
 
