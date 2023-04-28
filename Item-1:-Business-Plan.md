@@ -28,9 +28,7 @@ We will be providing several scholarship AND internship opportunities at Seanet.
 
 Furthermore, because we understand the potential of students we will be providing a plethora of opportunities for them to show their talents and skills. We will do this through a plethora of hackathons and other events that will show the ideas of students.
 
-To spread our presence on a monetary level, we will be handing out merchandise such as clothes and even shoes, perhaps collaborating with Nike as well.
-
-
+We will also use the opportunity of joining the [Lean in Design Forum 2023](https://leanconstruction.org/designforum23/), a conference located in Chicago, Illinois that takes place from June 20-21. Lean Construction Institute, the conference host, is a membership-based organization that strives to transform the building industry with its thinking and technology. This conference is beneficial to our company because their teaching in Lean methods and thinking in design will bring quality and successful performance in the construction industry. This will also bring opportunities for networking with designers, architects, and engineers in their respective fields. Therefore, this conference is a great opportunity for Seanet to develop its skills and design capabilities to perform well on its project of creating an underwater city.
 
 
 # D. Teams 
