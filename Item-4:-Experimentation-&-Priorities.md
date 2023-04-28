@@ -1,7 +1,7 @@
 # A. Experimentation
 
 
-## OKR1
+## OKR1 - Have our company build the floor foundation near the Hawaiian coast
 
 Create and develop a plan to build a successful, stable, and strong foundation on the seafloor.
 
@@ -14,7 +14,7 @@ Communicate the results of your experiment to potential customers and marine con
 Then, use the best method in terms of longevity, speed, and cost, to construct a one-acre by one-acre floor foundation on the seafloor within 3 years.
 
 
-## OKR2
+## OKR2 - Have the company create an improved high-strength concrete for underwater construction
 
 Identify the factors that affect the compressive strength of concrete and the ways in which these factors can be optimized for underwater construction.
 
@@ -30,7 +30,7 @@ Collect data on the compressive strength and durability of the high-strength con
 Communicate the results of your experiment to potential customers and industry stakeholders. Use case studies, white papers, and other marketing materials to showcase the benefits of your high-strength concrete mix for underwater construction.
 
 
-## OKR3
+## OKR3 - Have our company gain offshore construction contracts to build in the Pacific Ocean
 
 Create and develop a plan to obtain the ideal contracts to build near the Hawaiian coast. 
 
