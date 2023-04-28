@@ -42,7 +42,7 @@ We will also use the opportunity of joining the [Lean in Design Forum 2023](http
 Zachary Dimalanta is the CEO of Seanet and oversees all the development plans that go into expanding Seanet. Having graduated from Cal State East Bay with both a bachelor's degree in computer science, he has also received a masters in engineering and computer science. Zachary Dimalanta also served as an engineer in both NASA and Tesla contributing to the building of rockets as well as satellites. Since his founding of Seanet, Zachary's goal is to not only improve life for humans, but also to expand the homes of many, allowing for a society with various opportunities with an environment very beautiful and fascinating - the ocean. 
 
 ## Lewell Yalung
-![](https://github.com/JaredFerriols/Seanet/blob/main/wiki_images/i-converter_com.png)
+![](https://github.com/JaredFerriols/Group-3-Entrepreneurship-Project/blob/main/wiki_images/biographyimg.png)
 
 
 
