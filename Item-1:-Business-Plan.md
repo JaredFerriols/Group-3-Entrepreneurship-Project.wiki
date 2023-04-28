@@ -2,7 +2,7 @@
 Seanet
 
 # B. Long-Term Vision Statement
-## Goals: 
+## Goals
 
 We at Seanet are people who appreciate the glorious mystery of nature. With all the vast growing technology that is being created by huge corporations such as Microsoft, SpaceX, NASA, Google - they have searched vast and wide in their fields of exploration (SpaceX - space and Microsoft - computers). However, as we have observed, there is not a lot of technology focused on the exploration of the ocean. That being said, our goals lie in the vast unearthing of the deep levels of the oceans, and our ultimate goal is to build a city under the ocean.
 
