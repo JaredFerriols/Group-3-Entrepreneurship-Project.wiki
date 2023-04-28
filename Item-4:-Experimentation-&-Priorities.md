@@ -44,7 +44,7 @@ Spread awareness of constructing the underwater city to consumers through market
 
 # B. Priorities
 
-Our first and most important priority is OKR 3. We believe that by getting Hawaiian offshore construction contracts in our company, they can allow us to authentically build the underwater city. This is the first proper step in creating an underwater city, as all plans and research are useless without proper permission of building underwater.
+Our first and most important priority is OKR 3. We believe that by getting Hawaiian offshore construction contracts in our company, they can allow us to authentically build the underwater city. This is the first proper step in creating an underwater city, as all plans and research are useless without proper authorization for construction in underwater.
 
 OKR 2 is a part of our preparations for creating the underwater city by improving and verifying the functionality of our materials. In order for us to start our project of creating an underwater city, we need to make sure that our materials will stand the specific deep underwater conditions. 
 
