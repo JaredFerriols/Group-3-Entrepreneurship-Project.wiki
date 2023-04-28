@@ -79,7 +79,7 @@ Objective: Have our company build the floor foundation near the Hawaiian coast.
 Key Result: Have at most 90% of the floor foundation built on the seafloor in 3 years.
 
 ## 2ND OKR
-Objective: Have the company create an improved high-strength concrete for underwater construction.
+Objective: Have our company create an improved high-strength concrete for underwater construction.
 
 Key Result: Have the high-strength concrete mix be able to increase compressive strength by 25% of 8000 psi in 3 years.
 
