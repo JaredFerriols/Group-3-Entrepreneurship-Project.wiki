@@ -8,15 +8,15 @@ We at Seanet are people who appreciate the glorious mystery of nature. With all 
 
 
 
-## Where did the idea come from?:
+## Where did the idea come from?
 
-The idea came from 2 places. The quote, "We know more about the surface of the Moon and about Mars than we do about [the deep seafloor], despite the fact that we have yet to extract a gram of food, a breath of oxygen or a drop of water from those bodies." by Paul Snelgrove, a marine biologist, is a testament to how much more we need to explore the ocean and do what we do best as humans - expand. The 2nd place this ambitious idea came from is the idea of Atlantis - after being sunk to the bottom of the ocean by the gods. At Seanet we are not only technology evangelists, but we are also artists at heart and we seek beauty. The idea of a city like New York, a city with tall buildings and vast lights underwater, would be surreal.
+The idea came from two places. The quote, "We know more about the surface of the Moon and about Mars than we do about [the deep seafloor], despite the fact that we have yet to extract a gram of food, a breath of oxygen or a drop of water from those bodies." by Paul Snelgrove, a marine biologist, is a testament to how much more we need to explore the ocean and do what we do best as humans - expand. The 2nd place this ambitious idea came from is the idea of Atlantis - after being sunk to the bottom of the ocean by the gods. At Seanet we are not only technology evangelists, but we are also artists at heart and we seek beauty. The idea of a city like New York, a city with tall buildings and vast lights underwater, would be surreal.
 
 
 
-## What is the purpose, values, and mission?:
+## What is the purpose, values, and mission?
 
-As already stated, while we are big on technology, we are ultimately artists. With that, our purpose is to uncover the deep sea and be able to design its vast deep sea floor with beautiful bright lights, and buildings. Furthermore, our values as a company are: Honesty, Trust, Accountability, and Respect. We understand as a company that this will not be an easy task; there will be many ecosystems that we will have to be cautious of not to harm and, or destroy. The target audience is of course everyone, but we understand that if we were to harm species and their homes it would affect us negatively, not only from a business standpoint, but from an angle of trust within our community. Alongside all the tasks that were mentioned, we are a tech company. So our first product will be a deep sea "car".
+As already stated, while we are big on technology, we are ultimately artists. With that, our purpose is to uncover the deep sea and be able to design its vast deep sea floor with beautiful bright lights, and buildings. Furthermore, our values as a company are: Honesty, Trust, Accountability, and Respect. We understand as a company that this will not be an easy task; there will be many ecosystems that we will have to be cautious of not to harm and, or destroy. The target audience is of course everyone, but we understand that if we were to harm species and their homes it would affect us negatively, not only from a business standpoint, but from an angle of trust within our community. 
 
 
 
