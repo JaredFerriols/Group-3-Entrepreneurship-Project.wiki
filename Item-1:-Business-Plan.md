@@ -24,7 +24,7 @@ As already stated, while we are big on technology, we are ultimately artists. Wi
 
 Due to our company being very diverse in goals, this allows our company a variety of career opportunities to hire people and allows for different perspectives and ideas to influence present and future generations. That being said, here is our list of external opportunities our company will provide.
 
-We will be providing several scholarship AND internship opportunities at Seanet. We at Seamet understand the creative mind that students can have at very young ages - which is why we will mainly give internships that last throughout the summer. 
+We will be providing several scholarship AND internship opportunities at Seanet. We at Seanet understand the creative mind that students can have at very young ages - which is why we will mainly give internships that last throughout the summer. 
 
 Furthermore, because we understand the potential of students we will be providing a plethora of opportunities for them to show their talents and skills. We will do this through a plethora of hackathons and other events that will show the ideas of students.
 
